@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+.bg-hotel {
+  background-image: url('/hotel.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-history{
+  background-image: url('/history.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.bg-why{
+  background-image: url('/why.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.bg-experience{
+  background-image: url('/experience.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.bg-facilities{
+  background-image: url('/facilities.jpg');
+  background-size: cover;
+  background-position: center;
+}

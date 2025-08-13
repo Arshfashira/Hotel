@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+.bg-hotel {
+  background-image: url('/react//public/Hotel.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+body {
+  overflow: hidden;
+}
+
+body {
+  overflow-y: scroll;
+  scrollbar-width: none; /* Firefox */
+}
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
